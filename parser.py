@@ -7,6 +7,7 @@ from config import CONFIG, ROW_SELECTORS
 
 
 def scroll_to_load_all_rows(page, target_count=150, max_attempts=20):
+    #                               ^^^ было 135
     """
     Прокручивает страницу, пока не будет загружено target_count строк
     или пока количество строк не перестанет увеличиваться.
@@ -188,5 +189,7 @@ def collect_crypto_data(page, max_coins=CONFIG['max_coins']):
         page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
         time.sleep(3)
         rows = get_table_rows(page)
+
+    return process_rows(rows, max_coins)
 
     return process_rows(rows, max_coins)
