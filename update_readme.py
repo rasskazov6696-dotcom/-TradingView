@@ -84,7 +84,7 @@ def build_header() -> str:
         "[![TradingView](https://img.shields.io/badge/Source-TradingView-1E88E5?style=for-the-badge&logo=tradingview&logoColor=white)](https://ru.tradingview.com/crypto-coins-screener/)\n"
         "[![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](./LICENSE)\n\n"
         "> 🚀 Автоматический парсер криптовалют с **TradingView Crypto Screener**.\n"
-        "> Собирает данные о **150 монетах** и сохраняет в CSV с разделителем `;` (для Excel).\n\n"
+        "> Собирает данные о **200 монетах** и сохраняет в CSV с разделителем `;` (для Excel).\n\n"
         #                ^^^ было 135
         "---\n"
     )
@@ -157,7 +157,7 @@ def build_run_block() -> str:
         "**Run workflow**, затем во всплывающем меню ещё раз нажмите финальную зелёную кнопку **Run workflow**.\n"
         "3. **Дождитесь окончания** — процесс сбора занимает **1–2 минуты**. "
         "Индикатор будет гореть 🟡 жёлтым, а после успешного завершения сменится на 🟢 зелёную галочку.\n\n"
-        "> 💡 *Результат:* парсер автоматически загрузит данные по **150 монетам** "
+        "> 💡 *Результат:* парсер автоматически загрузит данные по **200 монетам** "
         #                                                       ^^^ было 135
         "с TradingView и создаст новый CSV в корне репозитория.\n\n"
         "---\n"
